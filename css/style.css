@@ -96,6 +96,32 @@ html[lang="kk"] .ru {
   display: none !important;
 }
 
+html[lang="kk"] {
+  --font: "Segoe UI", "Noto Sans", "Arial", sans-serif;
+  --display: "Segoe UI", "Noto Sans", "Arial", sans-serif;
+}
+
+html[lang="kk"] body {
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+html[lang="kk"] h1,
+html[lang="kk"] h2,
+html[lang="kk"] h3,
+html[lang="kk"] .brand-name,
+html[lang="kk"] .kz {
+  letter-spacing: normal;
+}
+
+html[lang="kk"] h1,
+html[lang="kk"] h2,
+html[lang="kk"] h3 {
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
 .skip {
   position: absolute;
   width: 1px;
