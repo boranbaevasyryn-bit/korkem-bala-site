@@ -962,7 +962,7 @@ h2 {
   }
 }
 
-@media (max-width: 980px) {
+@media (max-width: 980px) {.section-head{display:block}.section-head p{margin-top:10px}
   .hero-grid,
   .about-grid,
   .programs,
